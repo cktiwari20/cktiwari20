@@ -2,7 +2,7 @@
 
 > **Auto-updated every morning** with fresh **AI projects & news**, **cool new sites**, and **new games & gaming news** so there's always something new to explore on GitHub.
 >
-> 🕒 Last refreshed: **Dec 28, 2026 · 12:10 PM IST** (`2026-12-28`) · [🔄 Refresh manually](https://github.com/cktiwari20/cktiwari20/actions/workflows/update-readme.yml)
+> 🕒 Last refreshed: **Dec 28, 2026 · 12:11 PM IST** (`2026-12-28`) · [🔄 Refresh manually](https://github.com/cktiwari20/cktiwari20/actions/workflows/update-readme.yml)
 
 **Jump to:** [🤖 New AI](#-new-ai-projects-on-github) · [📰 AI News](#-latest-ai-news) · [🌐 New Sites](#-cool-new-sites--web-apps) · [🎮 New Games](#-new-games-to-try) · [🕹️ Gaming News](#%EF%B8%8F-latest-gaming-news) · [⚡ Train GitHub Feed](#-explore-more--train-your-github-feed)
 
@@ -38,11 +38,11 @@ _Fresh headlines from Hugging Face, TechCrunch AI, and The Verge AI:_
 _Fresh launches from Show HN & Product Hunt:_
 
 - [**NYC Overworld – a 1:1 free-roam Manhattan in the browser**](https://nycoverworld.volkopat.me) — _Show HN • 23 pts_
-- [**whatthefuck.in**](https://www.producthunt.com/products/whatthefuck-in) — _Product Hunt_
-- [**Last Page**](https://last-page-game.vercel.app) — _Show HN • 39 pts_
 - [**KineForge Walker**](https://www.producthunt.com/products/kineforge-walker) — _Product Hunt_
-- [**Microsprite – Pixel art editor with Godot/Phaser export and MCP**](https://microsprite.com/) — _Show HN • 52 pts_
+- [**Last Page**](https://last-page-game.vercel.app) — _Show HN • 39 pts_
 - [**ElevenLabs Voice Design v4**](https://www.producthunt.com/products/elevenlabs) — _Product Hunt_
+- [**Microsprite – Pixel art editor with Godot/Phaser export and MCP**](https://microsprite.com/) — _Show HN • 52 pts_
+- [**Tower of HN**](https://www.producthunt.com/products/tower-of-hn) — _Product Hunt_
 
 ### Rising Open-Source Web Apps with Live Sites
 | Project | Live Site | Stars | What it is |
@@ -60,7 +60,7 @@ _Latest releases from Steam & Free-to-Play (PC & Browser):_
 
 - [**Coalescence**](https://store.steampowered.com/app/5532160/) — _Free • Steam_
 - [**Silver Palace**](https://www.freetogame.com/silver-palace) — _Free • RPG • PC (Windows)_
-- [**Brink of Broken**](https://store.steampowered.com/app/3661680/) — _$4.96 (-29%) • Steam_
+- [**Brink of Broken**](https://store.steampowered.com/app/3661680/) — _$4220.00 (-29%) • Steam_
 - [**Path of Exile 2**](https://www.freetogame.com/path-of-exile-2) — _Free • MMORPG • PC (Windows)_
 - [**LiangYu**](https://store.steampowered.com/app/5793540/) — _Free • Steam_
 - [**UFL**](https://www.freetogame.com/ufl) — _Free • Sports • PC (Windows)_
